@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Splitter </title>
+  <link rel="stylesheet" href="design.css" />
+  
+</head>
+<body>
+  <header class="navbar">
+    <h1>Expense Splitter </h1>
+  </header>
+
+  <main class="container">
+    <section id="friends-section" class="card">
+      <h2>👥 Friends</h2>
+      <form id="friend-form">
+        <input type="text" id="friend-name" placeholder="Enter friend name" required />
+        <button type="submit" class="btn">Add Friend</button>
+      </form>
+      <ul id="friend-list"></ul>
+    </section>
+
+    <section id="expense-section" class="card">
+      <h2> Add Expense</h2>
+      <form id="expense-form">
+  <input type="text" id="expense-name" placeholder="Expense name (e.g., Dinner)" required />
+  <input type="number" id="expense-amount" placeholder="Total amount (₹)" required />
+  <input type="date" id="expense-date" required />
+  <select id="paid-by">
+    
+    <option value="" disabled selected>Paid By</option>
+  </select>
+  <button type="submit" class="btn">Add Expense</button>
+</form>
+<div id="expense-list"></div>
+
+    </section>
+
+    <section id="summary-section" class="card">
+      <h2> Summary</h2>
+      <div id="summary-content">
+        <p>No expenses yet. Add one above </p>
+      </div>
+    </section>
+  </main>
+  <div id="settle-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <h2>Settle Up 💸</h2>
+    <p id="modal-text"></p>
+    <button id="pay-btn" class="btn">Pay Now</button>
+    <p id="payment-success" style="display:none;color:#00c853;margin-top:10px;">Payment Successful ✅</p>
+  </div>
+</div>
+
+  <footer>
+    <p>Made with ❤️ in India | UPI-Inspired 💸</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  
+
+</body>
+</html>
